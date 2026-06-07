@@ -1,0 +1,5 @@
+.env
+venv/
+doc_files/
+sessions/
+__pycache__/
